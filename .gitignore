@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+.terraform/
+.terraform.lock.hcl
+*.log
+*.test
+*.tfplan
+*.tfstate
+*.tfstate.*
+*.tfvars
+/dist/
+/terraform-provider-guaracloud
